@@ -1,0 +1,139 @@
+/* ========== DESKTOP VIEW ========== */
+@media only screen and (min-width: 769px) {
+
+  .topbar {
+    height: 60px;
+    /* background: #5b86e5; */
+    /* color: #181717; */
+    display: flex;
+    align-items: center;
+    padding: 0 24px;
+    position: fixed;
+    top: 0;
+    left: 260px;
+    right: 0;
+    z-index: 100;
+  }
+
+  .menu-btn {
+    display: none;
+  }
+
+  .top-title {
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 260px;
+    height: 100vh;
+    background: #ffffff;
+    box-shadow: 2px 0 20px rgba(0, 0, 0, 0.1);
+    padding-top: 80px;
+  }
+
+  .sidebar a {
+    display: block;
+    padding: 18px 22px;
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    border-bottom: 1px solid #eee;
+  }
+
+  .sidebar a.active {
+    background: #eef3ff;
+    color: #5b86e5;
+    font-weight: bold;
+  }
+
+  /* Push content */
+  .page-content {
+    margin-left: 260px;
+    padding: 100px 40px 40px; /* 👈 TOP padding increased */
+    background: #f4f6fb;
+    min-height: 100vh;
+  }
+
+  .overlay {
+    display: none;
+  }
+}
+
+/* ========== MOBILE VIEW ========== */
+@media only screen and (max-width: 768px) {
+
+  .topbar {
+    height: 56px;
+    background: #5b86e5;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1001;
+  }
+
+  .menu-btn {
+    font-size: 26px;
+    background: none;
+    border: none;
+    color: #fff;
+    margin-right: 12px;
+  }
+
+  .top-title {
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  .overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    width: 260px;
+    height: 100vh;
+    background: #fff;
+    padding-top: 70px;
+    transition: left 0.3s ease;
+    z-index: 1002;
+    box-shadow: 6px 0 18px rgba(0, 0, 0, 0.2);
+    
+  }
+
+  .sidebar.open {
+    left: 0;
+  }
+
+  .sidebar a {
+    display: block;
+    padding: 16px 20px;
+    font-size: 16px;
+    text-decoration: none;
+    color: #333;
+    border-bottom: 1px solid #eee;
+  }
+
+  .sidebar a.active {
+    background: #eef3ff;
+    color: #5b86e5;
+    font-weight: bold;
+  }
+
+  .page-content {
+    padding: 20px;
+    background: #eef1f7;
+    min-height: 100vh;
+  }
+}
